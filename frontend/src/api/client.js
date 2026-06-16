@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const client = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://finance-tracker-backend-os9p.onrender.com/api',
   headers: { 'Content-Type': 'application/json' }
 });
 

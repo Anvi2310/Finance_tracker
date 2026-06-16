@@ -1,0 +1,3290 @@
+{
+  "users": [
+    {
+      "id": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "Anvith Chakilam",
+      "email": "demo@fintrack.app",
+      "password": "$2a$12$eON53RVJoSKhYyN0v4CV5ODATpzbpSs47AOr0TFA57rUwQFc9B7H6",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": true,
+      "createdAt": "2026-04-20T09:25:07.091Z"
+    },
+    {
+      "id": "user-001-kushal",
+      "name": "Kushal",
+      "email": "kushal@example.com",
+      "password": "$2a$12$BEDCOUfRf10dCH7mU7anbOa4nYddob2Gyc1/qL3JTdRtKgS0/wUvK",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": true,
+      "createdAt": "2026-03-15T08:30:00.000Z"
+    },
+    {
+      "id": "user-002-chethan",
+      "name": "Chethan",
+      "email": "chethan@example.com",
+      "password": "$2a$12$e2bDuo78xxhMgzV/GJyYqegYdDGgafJLq0LSlQBmuMhIpN3tLqtky",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": true,
+      "createdAt": "2026-02-10T11:45:00.000Z"
+    },
+    {
+      "id": "user-003-ayushi",
+      "name": "Ayushi",
+      "email": "ayushi@example.com",
+      "password": "$2a$12$TEZOGAcFywkQVjxQkqzyr.oqgkFs5mQWnRl2FbtOB4c13W1I2cJ7a",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": false,
+      "createdAt": "2026-01-20T14:20:00.000Z"
+    },
+    {
+      "id": "user-004-amrutha",
+      "name": "Amrutha",
+      "email": "amrutha@example.com",
+      "password": "$2a$12$Ud9BSWSzISVm6FIsra54yOBkD5VFC44eJtIbK4t5B9yKEHH5SCFy6",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": true,
+      "createdAt": "2026-04-22T09:15:00.000Z"
+    },
+    {
+      "id": "user-005-krishna",
+      "name": "Krishna",
+      "email": "krishna@example.com",
+      "password": "$2a$12$0365A0t9yTiQh4CUTm2WpuwYnphX9FPWBJWmcUtQtDH7agcvj9E1e",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": false,
+      "createdAt": "2026-04-01T16:50:00.000Z"
+    },
+    {
+      "id": "fbe86037-50b1-4536-9129-3266237a974c",
+      "name": "Super Admin",
+      "email": "admin@fintrack.com",
+      "password": "$2a$12$GBjUFRK3bLDhKTh/.1bflucPBKJDvkr/x7Lof/akAtrWXQGlZydAy",
+      "avatar": null,
+      "currency": "INR",
+      "isActive": true,
+      "isAdmin": true,
+      "createdAt": "2026-06-16T11:45:12.524Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "ed109af6-c015-4979-a3e6-28a3ce2b2aa1",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Salary - April 2026",
+      "amount": 85000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+      "date": "2026-04-15T09:25:07.091Z",
+      "notes": "Monthly salary credit",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-15T09:25:07.091Z"
+    },
+    {
+      "id": "e5c1e991-db2f-492a-8c27-beba1440df44",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Salary - March 2026",
+      "amount": 85000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+      "date": "2026-03-16T09:25:07.091Z",
+      "notes": "Monthly salary credit",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-16T09:25:07.091Z"
+    },
+    {
+      "id": "410b2c0b-f2da-47df-acbe-bf7ee17f86e4",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Salary - February 2026",
+      "amount": 85000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+      "date": "2026-02-16T09:25:07.091Z",
+      "notes": "Monthly salary credit",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-16T09:25:07.091Z"
+    },
+    {
+      "id": "d56656cb-a5b3-45b5-8fa1-c71a9c1384c2",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Freelance payment - Web project",
+      "amount": 15000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+      "date": "2026-03-31T09:25:07.091Z",
+      "notes": "Client project delivery",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-31T09:25:07.091Z"
+    },
+    {
+      "id": "194ea756-acdf-4db7-b346-412b0674bc5b",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Freelance - UI design",
+      "amount": 8000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+      "date": "2026-03-01T09:25:07.091Z",
+      "notes": "Logo design project",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-01T09:25:07.091Z"
+    },
+    {
+      "id": "7ba285bc-e3af-4be0-bc6e-022878d490a0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Swiggy - Biryani House",
+      "amount": 450,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-19T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-19T09:25:07.091Z"
+    },
+    {
+      "id": "5919b65e-670c-4d32-ac29-cbfb64f9b52f",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zomato - Pizza delivery",
+      "amount": 599,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-17T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-17T09:25:07.091Z"
+    },
+    {
+      "id": "84991111-3695-4cda-9446-e8543e0013b3",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Swiggy - South Indian",
+      "amount": 320,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-14T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-14T09:25:07.091Z"
+    },
+    {
+      "id": "13bed5b5-f8d0-4084-8aee-80be76f7f431",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "KFC - Bucket meal",
+      "amount": 799,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-10T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-10T09:25:07.091Z"
+    },
+    {
+      "id": "b569db58-0acc-433a-afdf-67468743bd0e",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Dominos - Medium pizza",
+      "amount": 549,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-06T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-06T09:25:07.091Z"
+    },
+    {
+      "id": "aa4f4cee-850a-4a64-907d-72a8c004ce2d",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zomato - Chinese food",
+      "amount": 680,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-02T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-02T09:25:07.091Z"
+    },
+    {
+      "id": "b83c6855-1876-463a-ac2e-ce899e9ec67c",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Swiggy - Healthy bowl",
+      "amount": 390,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-29T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-29T09:25:07.091Z"
+    },
+    {
+      "id": "8220d97a-575c-4706-9194-4a0875d1cb4e",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "McDonalds - Combo meal",
+      "amount": 299,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-23T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-23T09:25:07.091Z"
+    },
+    {
+      "id": "9d893c9a-ead0-45dd-bd2a-2384ea1751b7",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Swiggy - Late night snack",
+      "amount": 250,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-16T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-16T09:25:07.091Z"
+    },
+    {
+      "id": "b289f428-24e0-4435-8b05-67ffdd8888e0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zomato - Restaurant order",
+      "amount": 1200,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-09T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-09T09:25:07.091Z"
+    },
+    {
+      "id": "851bf2fa-86f1-473f-84c4-9aa48076b4a3",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Swiggy - North Indian thali",
+      "amount": 380,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-02-24T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-24T09:25:07.091Z"
+    },
+    {
+      "id": "c351f576-c432-4c72-ad57-dd33b11a5ad2",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "KFC - Zinger box",
+      "amount": 499,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-02-19T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-19T09:25:07.091Z"
+    },
+    {
+      "id": "e311156f-a1cd-45ba-bc5e-cd6ef2405bcd",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Uber - Office commute",
+      "amount": 180,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-18T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-18T09:25:07.091Z"
+    },
+    {
+      "id": "69568bcc-5547-4a1c-9e6a-eb05f718be1c",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Ola - Airport pickup",
+      "amount": 850,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-12T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-12T09:25:07.091Z"
+    },
+    {
+      "id": "8e792811-428b-4206-96ea-fc62f1996f23",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Rapido - Bike ride",
+      "amount": 75,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-08T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-08T09:25:07.091Z"
+    },
+    {
+      "id": "bdba69a8-d18e-407d-9bc3-b2def5f415b4",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Uber - Evening ride",
+      "amount": 220,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-04T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-04T09:25:07.091Z"
+    },
+    {
+      "id": "471148bf-64be-4744-809b-1b44241bda25",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Metro recharge",
+      "amount": 500,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-26T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-26T09:25:07.091Z"
+    },
+    {
+      "id": "b2cca747-46de-4f7e-8616-e25cfff46817",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Ola - Weekend trip",
+      "amount": 450,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-13T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-13T09:25:07.091Z"
+    },
+    {
+      "id": "684f0d99-46ae-4401-b35d-f7887a5e229b",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Uber - Daily commute",
+      "amount": 150,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-03T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-03T09:25:07.091Z"
+    },
+    {
+      "id": "d510ed68-b949-41ad-a2d9-a3099856286d",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Amazon - Wireless earbuds",
+      "amount": 2499,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-16T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-16T09:25:07.091Z"
+    },
+    {
+      "id": "71e795d4-1d58-4e52-9b47-940142ded707",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Flipkart - Phone case",
+      "amount": 399,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-05T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-05T09:25:07.091Z"
+    },
+    {
+      "id": "2f63e7e1-3a02-41ae-82ec-df44731c3e84",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Myntra - T-shirts pack",
+      "amount": 1299,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-21T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-21T09:25:07.091Z"
+    },
+    {
+      "id": "1389f67c-85ce-4815-a266-cb25828506f9",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Amazon - Laptop stand",
+      "amount": 1899,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-06T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-06T09:25:07.091Z"
+    },
+    {
+      "id": "055d95a7-138c-46f9-b11c-6ce207360545",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Flipkart - Books order",
+      "amount": 650,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-02-24T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-24T09:25:07.091Z"
+    },
+    {
+      "id": "8c865535-e155-49d5-9743-88c18eec8ecf",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Netflix - Monthly",
+      "amount": 649,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-15T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-15T09:25:07.091Z"
+    },
+    {
+      "id": "bf83eb7a-0f55-48bd-ae26-34fc96338410",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Spotify - Premium",
+      "amount": 119,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-15T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-15T09:25:07.091Z"
+    },
+    {
+      "id": "44163e07-e225-41ee-beaf-91c92d254955",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Hotstar - Annual (pro-rata)",
+      "amount": 250,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-15T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-15T09:25:07.091Z"
+    },
+    {
+      "id": "6178abf8-a9c8-4fe1-b279-c0b02d1baea7",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Netflix - Monthly",
+      "amount": 649,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-16T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-16T09:25:07.091Z"
+    },
+    {
+      "id": "d5c32184-b3ec-48df-8c62-8bb9768df6e3",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Spotify - Premium",
+      "amount": 119,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-16T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-16T09:25:07.091Z"
+    },
+    {
+      "id": "e097c6dd-88cf-4f92-be6c-1a3abf1207d9",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Netflix - Monthly",
+      "amount": 649,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-02-14T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-14T09:25:07.091Z"
+    },
+    {
+      "id": "f72ab08c-1f12-45a3-a83d-4db2e99c5b0a",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Spotify - Premium",
+      "amount": 119,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-02-14T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-14T09:25:07.091Z"
+    },
+    {
+      "id": "c32a9dd9-8427-4cca-b997-55df160778e7",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Electricity bill - April",
+      "amount": 1800,
+      "type": "expense",
+      "categoryId": "cat_utilities",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-13T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-13T09:25:07.091Z"
+    },
+    {
+      "id": "39f0bda1-a0e4-4b8c-b8d3-6ed0f133095c",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Broadband - Airtel",
+      "amount": 999,
+      "type": "expense",
+      "categoryId": "cat_utilities",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-13T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-13T09:25:07.091Z"
+    },
+    {
+      "id": "5c9c7232-c800-44e5-92bb-99c0daf4c0b5",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Water bill",
+      "amount": 350,
+      "type": "expense",
+      "categoryId": "cat_utilities",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-13T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-13T09:25:07.091Z"
+    },
+    {
+      "id": "e4d91f0c-0018-4b00-9eaa-3f550b0230c5",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Electricity bill - March",
+      "amount": 2100,
+      "type": "expense",
+      "categoryId": "cat_utilities",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-14T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-14T09:25:07.091Z"
+    },
+    {
+      "id": "d00c6eee-35fa-4408-8011-5f9fb470b0e4",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Broadband - Airtel",
+      "amount": 999,
+      "type": "expense",
+      "categoryId": "cat_utilities",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-14T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-14T09:25:07.091Z"
+    },
+    {
+      "id": "21018c3a-3c9d-44e4-a297-7716facc4034",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zerodha - SIP NIFTY50",
+      "amount": 5000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-17T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-17T09:25:07.091Z"
+    },
+    {
+      "id": "6bb9ed1c-7acf-45d0-85ab-16d7598b5a6e",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Groww - Mutual Fund SIP",
+      "amount": 3000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-17T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-17T09:25:07.091Z"
+    },
+    {
+      "id": "d249f589-02d3-4b48-b63d-d1e4bb61089c",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zerodha - Stock purchase",
+      "amount": 8000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-31T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-31T09:25:07.091Z"
+    },
+    {
+      "id": "9302c31a-45f7-4c73-9543-61ad3e0bc0c0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zerodha - SIP NIFTY50",
+      "amount": 5000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-18T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-18T09:25:07.091Z"
+    },
+    {
+      "id": "e020e0dd-04e7-43b2-a1e6-d4e50456f76e",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Groww - Mutual Fund SIP",
+      "amount": 3000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-18T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-18T09:25:07.091Z"
+    },
+    {
+      "id": "88d77618-59b1-41b2-9c75-676841d24ed3",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Zerodha - SIP NIFTY50",
+      "amount": 5000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-02-16T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-02-16T09:25:07.091Z"
+    },
+    {
+      "id": "76650d9f-8e9e-4b50-9c54-c087883a82e0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Pharmacy - Medicines",
+      "amount": 450,
+      "type": "expense",
+      "categoryId": "cat_health",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-11T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-11T09:25:07.091Z"
+    },
+    {
+      "id": "a48eac3b-3b56-4289-879b-d2ce0f6e0502",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Hospital - Health checkup",
+      "amount": 2500,
+      "type": "expense",
+      "categoryId": "cat_health",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-11T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-11T09:25:07.091Z"
+    },
+    {
+      "id": "3249677c-c367-4a38-9923-a6e454bc3dee",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Udemy - React course",
+      "amount": 499,
+      "type": "expense",
+      "categoryId": "cat_education",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-04-09T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-09T09:25:07.091Z"
+    },
+    {
+      "id": "de26b9f7-3763-4b82-a119-fcad6880fdbc",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Coursera - ML specialization",
+      "amount": 3200,
+      "type": "expense",
+      "categoryId": "cat_education",
+      "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+      "date": "2026-03-01T09:25:07.091Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-03-01T09:25:07.091Z"
+    },
+    {
+      "id": "539dfdfc-c3f1-408e-bdff-2b3171768015",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Test transaction with manual category",
+      "amount": 500,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "accountId": null,
+      "date": "2026-04-20T00:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-20T09:41:32.495Z"
+    },
+    {
+      "id": "cd2e5194-0203-4d72-a894-ead523858c4f",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "kalki",
+      "amount": 122,
+      "type": "expense",
+      "categoryId": "cat_cf526469-4205-455b-83da-d94a21176909",
+      "accountId": null,
+      "date": "2026-04-27",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-27T17:17:40.654Z"
+    },
+    {
+      "id": "69abf8b5-82a5-4682-aa4c-be1837993920",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "rapido",
+      "amount": 122,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": null,
+      "date": "2026-04-27",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-27T17:18:00.838Z"
+    },
+    {
+      "id": "8e207439-6c04-48b4-bc0e-5c0921b2a560",
+      "userId": "user-001-kushal",
+      "description": "Office Supplies",
+      "amount": 2500,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "date": "2026-04-20T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "id": "54ccba56-2c70-4c8d-8cee-3d1c2e96d063",
+      "userId": "user-001-kushal",
+      "description": "Salary",
+      "amount": 75000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "date": "2026-04-15T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "id": "d80b41ae-bac3-4077-85da-41d848aa13d5",
+      "userId": "user-001-kushal",
+      "description": "Coffee Shop",
+      "amount": 350,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "date": "2026-04-19T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-19T00:00:00.000Z"
+    },
+    {
+      "id": "d564280d-2937-4bce-90de-2f291c291f68",
+      "userId": "user-001-kushal",
+      "description": "Uber Ride",
+      "amount": 450,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "date": "2026-04-18T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-18T00:00:00.000Z"
+    },
+    {
+      "id": "82a8008f-5cc1-4e72-a2b6-595ea9196d33",
+      "userId": "user-001-kushal",
+      "description": "Netflix Subscription",
+      "amount": 199,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "date": "2026-04-17T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-17T00:00:00.000Z"
+    },
+    {
+      "id": "464598fb-b34c-4274-a6b8-831e51b564a1",
+      "userId": "user-001-kushal",
+      "description": "Gym Membership",
+      "amount": 1200,
+      "type": "expense",
+      "categoryId": "cat_health",
+      "date": "2026-04-10T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-10T00:00:00.000Z"
+    },
+    {
+      "id": "3764d8cf-640d-4b86-b2c5-f2c57794c2b9",
+      "userId": "user-001-kushal",
+      "description": "Freelance Project",
+      "amount": 15000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "date": "2026-04-05T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-05T00:00:00.000Z"
+    },
+    {
+      "id": "2367678a-1a1a-41fa-bfcb-f7713aa5f8ee",
+      "userId": "user-001-kushal",
+      "description": "Dinner",
+      "amount": 1850,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "date": "2026-04-14T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-14T00:00:00.000Z"
+    },
+    {
+      "id": "b757b10d-8731-4410-bba7-4d47653aa584",
+      "userId": "user-002-chethan",
+      "description": "Salary",
+      "amount": 65000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "date": "2026-04-15T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-15T00:00:00.000Z"
+    },
+    {
+      "id": "30a16380-17a3-4fdf-bdca-92d839ae47a7",
+      "userId": "user-002-chethan",
+      "description": "Grocery Shopping",
+      "amount": 4200,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "date": "2026-04-20T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-20T00:00:00.000Z"
+    },
+    {
+      "id": "e38e1e4e-f386-4367-9247-9d433cdf3509",
+      "userId": "user-002-chethan",
+      "description": "Medical Checkup",
+      "amount": 3500,
+      "type": "expense",
+      "categoryId": "cat_health",
+      "date": "2026-04-18T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-18T00:00:00.000Z"
+    },
+    {
+      "id": "50d7d7a4-7bf8-446b-bcd8-18045ee84c4a",
+      "userId": "user-002-chethan",
+      "description": "Flight Ticket",
+      "amount": 8500,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "date": "2026-04-12T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-12T00:00:00.000Z"
+    },
+    {
+      "id": "a643e2b5-d5ff-42fb-ba19-f6798cbf2332",
+      "userId": "user-002-chethan",
+      "description": "Online Course",
+      "amount": 5000,
+      "type": "expense",
+      "categoryId": "cat_education",
+      "date": "2026-04-08T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-08T00:00:00.000Z"
+    },
+    {
+      "id": "9542ad2f-a587-4adf-9821-50ae14b70614",
+      "userId": "user-002-chethan",
+      "description": "Bonus",
+      "amount": 25000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "date": "2026-04-01T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-01T00:00:00.000Z"
+    },
+    {
+      "id": "6d961b79-57ee-484b-82da-aa59931d0f4a",
+      "userId": "user-004-amrutha",
+      "description": "Initial Salary",
+      "amount": 55000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "date": "2026-04-23T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "id": "24885b30-9a40-44fb-8d27-0f6548f90b7d",
+      "userId": "user-004-amrutha",
+      "description": "Welcome Lunch",
+      "amount": 850,
+      "type": "expense",
+      "categoryId": "cat_food",
+      "date": "2026-04-23T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "id": "e6d68110-6526-4c06-834d-bd6f06e33eed",
+      "userId": "user-004-amrutha",
+      "description": "Work Desk Setup",
+      "amount": 8000,
+      "type": "expense",
+      "categoryId": "cat_shopping",
+      "date": "2026-04-22T12:00:00.000Z",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-22T00:00:00.000Z"
+    },
+    {
+      "id": "11a4998c-66e4-4dcd-981d-6ded5d2f80e8",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "acer",
+      "amount": 1000,
+      "type": "expense",
+      "categoryId": "cat_other",
+      "accountId": null,
+      "date": "2026-04-27",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-27T20:10:05.913Z"
+    },
+    {
+      "id": "280a18cd-0c95-41c5-9f38-49578aa04807",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "kushal",
+      "amount": 400,
+      "type": "expense",
+      "categoryId": "cat_cf24a1d9-d6d5-4627-b043-71f9a7c24ae0",
+      "accountId": null,
+      "date": "2026-04-28",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": false,
+      "createdAt": "2026-04-28T07:27:14.261Z"
+    },
+    {
+      "id": "de1e6fe4-f4bd-48e3-b0a4-948c8f2ba591",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "uber",
+      "amount": 400,
+      "type": "expense",
+      "categoryId": "cat_travel",
+      "accountId": null,
+      "date": "2026-04-28",
+      "notes": "",
+      "tags": [],
+      "autoCategorized": true,
+      "createdAt": "2026-04-28T08:30:47.470Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_food",
+      "name": "Food & Dining",
+      "icon": "🍔",
+      "color": "#F59E0B",
+      "isSystem": true
+    },
+    {
+      "id": "cat_travel",
+      "name": "Travel",
+      "icon": "🚕",
+      "color": "#8B5CF6",
+      "isSystem": true
+    },
+    {
+      "id": "cat_shopping",
+      "name": "Shopping",
+      "icon": "🛍️",
+      "color": "#EC4899",
+      "isSystem": true
+    },
+    {
+      "id": "cat_investment",
+      "name": "Investment",
+      "icon": "📈",
+      "color": "#10B981",
+      "isSystem": true
+    },
+    {
+      "id": "cat_subscriptions",
+      "name": "Subscriptions",
+      "icon": "🎬",
+      "color": "#3B82F6",
+      "isSystem": true
+    },
+    {
+      "id": "cat_utilities",
+      "name": "Utilities",
+      "icon": "🏠",
+      "color": "#6B7280",
+      "isSystem": true
+    },
+    {
+      "id": "cat_income",
+      "name": "Income",
+      "icon": "💰",
+      "color": "#10B981",
+      "isSystem": true
+    },
+    {
+      "id": "cat_health",
+      "name": "Health",
+      "icon": "🏥",
+      "color": "#EF4444",
+      "isSystem": true
+    },
+    {
+      "id": "cat_education",
+      "name": "Education",
+      "icon": "📚",
+      "color": "#F97316",
+      "isSystem": true
+    },
+    {
+      "id": "cat_other",
+      "name": "Other",
+      "icon": "📦",
+      "color": "#9CA3AF",
+      "isSystem": true
+    },
+    {
+      "id": "cat_cf526469-4205-455b-83da-d94a21176909",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "game",
+      "icon": "🎮",
+      "color": "#3B82F6",
+      "type": "expense",
+      "isSystem": false,
+      "createdAt": "2026-04-27T17:17:35.922Z"
+    },
+    {
+      "id": "cat_cf24a1d9-d6d5-4627-b043-71f9a7c24ae0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "human buying",
+      "icon": "📦",
+      "color": "#3B82F6",
+      "type": "expense",
+      "isSystem": false,
+      "createdAt": "2026-04-28T07:27:12.281Z"
+    }
+  ],
+  "categoryRules": [
+    {
+      "id": "rule_1",
+      "keyword": "swiggy",
+      "categoryId": "cat_food",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_2",
+      "keyword": "zomato",
+      "categoryId": "cat_food",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_3",
+      "keyword": "dominos",
+      "categoryId": "cat_food",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_4",
+      "keyword": "mcdonalds",
+      "categoryId": "cat_food",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_5",
+      "keyword": "kfc",
+      "categoryId": "cat_food",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_6",
+      "keyword": "burger king",
+      "categoryId": "cat_food",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_7",
+      "keyword": "uber",
+      "categoryId": "cat_travel",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_8",
+      "keyword": "ola",
+      "categoryId": "cat_travel",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_9",
+      "keyword": "rapido",
+      "categoryId": "cat_travel",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_10",
+      "keyword": "metro",
+      "categoryId": "cat_travel",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_11",
+      "keyword": "amazon",
+      "categoryId": "cat_shopping",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_12",
+      "keyword": "flipkart",
+      "categoryId": "cat_shopping",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_13",
+      "keyword": "myntra",
+      "categoryId": "cat_shopping",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_14",
+      "keyword": "meesho",
+      "categoryId": "cat_shopping",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_15",
+      "keyword": "zerodha",
+      "categoryId": "cat_investment",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_16",
+      "keyword": "upstox",
+      "categoryId": "cat_investment",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_17",
+      "keyword": "groww",
+      "categoryId": "cat_investment",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_18",
+      "keyword": "nifty",
+      "categoryId": "cat_investment",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_19",
+      "keyword": "netflix",
+      "categoryId": "cat_subscriptions",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_20",
+      "keyword": "hotstar",
+      "categoryId": "cat_subscriptions",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_21",
+      "keyword": "spotify",
+      "categoryId": "cat_subscriptions",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_22",
+      "keyword": "prime",
+      "categoryId": "cat_subscriptions",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_23",
+      "keyword": "electricity",
+      "categoryId": "cat_utilities",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_24",
+      "keyword": "water",
+      "categoryId": "cat_utilities",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_25",
+      "keyword": "broadband",
+      "categoryId": "cat_utilities",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_26",
+      "keyword": "salary",
+      "categoryId": "cat_income",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_27",
+      "keyword": "income",
+      "categoryId": "cat_income",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_28",
+      "keyword": "credit",
+      "categoryId": "cat_income",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_29",
+      "keyword": "hospital",
+      "categoryId": "cat_health",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_30",
+      "keyword": "pharmacy",
+      "categoryId": "cat_health",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_31",
+      "keyword": "udemy",
+      "categoryId": "cat_education",
+      "priority": 1,
+      "userId": null
+    },
+    {
+      "id": "rule_32",
+      "keyword": "coursera",
+      "categoryId": "cat_education",
+      "priority": 1,
+      "userId": null
+    }
+  ],
+  "budgetGoals": [
+    {
+      "id": "db179b36-c280-4635-8801-ffacd484bbcc",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "categoryId": "cat_food",
+      "amount": 5000,
+      "period": "monthly",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "9a9d6820-c774-49ee-81ce-02747e6ee3ea",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "categoryId": "cat_shopping",
+      "amount": 3000,
+      "period": "monthly",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "96448f4e-e30a-4bff-bdda-c9559fe70c2b",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "categoryId": "cat_subscriptions",
+      "amount": 1500,
+      "period": "monthly",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "d60fe1e5-ef34-4c16-a3ac-c692ab8b6be8",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "categoryId": "cat_travel",
+      "amount": 2000,
+      "period": "monthly",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    }
+  ],
+  "savingsGoals": [
+    {
+      "id": "19862f16-9047-474a-93aa-553693367bb0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "Emergency Fund",
+      "targetAmount": 200000,
+      "currentAmount": 85000,
+      "targetDate": "2027-04-20",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "087b6f31-b358-43b1-81f7-01317b2810a6",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "Goa Trip",
+      "targetAmount": 30000,
+      "currentAmount": 12000,
+      "targetDate": "2026-10-20",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "5ee06f85-7f44-416a-b18a-26b1839b50f0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "New Laptop",
+      "targetAmount": 80000,
+      "currentAmount": 45000,
+      "targetDate": null,
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "0fb3a244-2fb1-4b03-adfb-a8cfbf6709dd",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "house",
+      "targetAmount": 500000,
+      "currentAmount": 0,
+      "targetDate": "2027-10-23",
+      "createdAt": "2026-04-28T08:28:07.725Z"
+    }
+  ],
+  "portfolioHoldings": [
+    {
+      "id": "01b3e0e7-899a-45f5-a527-fcc3d7886e75",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "RELIANCE",
+      "quantity": 10,
+      "avgPrice": 2650,
+      "type": "stock",
+      "createdAt": "2026-02-19T09:25:07.091Z"
+    },
+    {
+      "id": "316679f4-3d19-462d-a49a-a603f2870578",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "TCS",
+      "quantity": 5,
+      "avgPrice": 3750,
+      "type": "stock",
+      "createdAt": "2026-03-06T09:25:07.091Z"
+    },
+    {
+      "id": "31fdbc3b-ec4b-490f-a533-c7bd73eea53d",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "INFY",
+      "quantity": 15,
+      "avgPrice": 1380,
+      "type": "stock",
+      "createdAt": "2026-03-21T09:25:07.091Z"
+    },
+    {
+      "id": "07c6ae0c-fe09-4099-bccf-a47481941660",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "HDFCBANK",
+      "quantity": 8,
+      "avgPrice": 1580,
+      "type": "stock",
+      "createdAt": "2026-03-01T09:25:07.091Z"
+    },
+    {
+      "id": "4ac20a80-3802-4bba-8edb-1d984c288eea",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "NIFTY50",
+      "quantity": 20,
+      "avgPrice": 21500,
+      "type": "etf",
+      "createdAt": "2026-02-09T09:25:07.091Z"
+    },
+    {
+      "id": "c9e42721-6cc6-4e55-918c-e6e66c3f032a",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "GOLDBEES",
+      "quantity": 100,
+      "avgPrice": 55.5,
+      "type": "etf",
+      "createdAt": "2026-01-30T09:25:07.091Z"
+    }
+  ],
+  "portfolioTransactions": [
+    {
+      "id": "3d12affd-5fbc-47c7-abcd-c68a500374c8",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "RELIANCE",
+      "type": "buy",
+      "quantity": 10,
+      "price": 2650,
+      "total": 26500,
+      "date": "2026-02-19T09:25:07.091Z",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "4bbb27fc-fdb9-4d31-a691-d8c4bec2b7e0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "TCS",
+      "type": "buy",
+      "quantity": 5,
+      "price": 3750,
+      "total": 18750,
+      "date": "2026-03-06T09:25:07.091Z",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "35351ecf-37cd-47f5-a94a-aa76b6ee8df4",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "INFY",
+      "type": "buy",
+      "quantity": 15,
+      "price": 1380,
+      "total": 20700,
+      "date": "2026-03-21T09:25:07.091Z",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "440d2685-db2c-4aa5-89e2-a0f7cf55d0ea",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "HDFCBANK",
+      "type": "buy",
+      "quantity": 8,
+      "price": 1580,
+      "total": 12640,
+      "date": "2026-03-01T09:25:07.091Z",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "5af1b15b-3f66-4976-a404-8a23205cbdc7",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "NIFTY50",
+      "type": "buy",
+      "quantity": 20,
+      "price": 21500,
+      "total": 430000,
+      "date": "2026-02-09T09:25:07.091Z",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "8e0d65b5-de68-49f3-9848-91588506ff26",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "symbol": "GOLDBEES",
+      "type": "buy",
+      "quantity": 100,
+      "price": 55.5,
+      "total": 5550,
+      "date": "2026-01-30T09:25:07.091Z",
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    }
+  ],
+  "brokerConnections": [],
+  "loginAttempts": [
+    {
+      "email": "admin@fintrack.app",
+      "count": 1,
+      "lastAttempt": 1777312779397
+    },
+    {
+      "email": "admin@1234",
+      "count": 2,
+      "lastAttempt": 1781610121706
+    },
+    {
+      "email": "Admin@1234",
+      "count": 1,
+      "lastAttempt": 1781610133053
+    },
+    {
+      "email": "admin@fintrack.com",
+      "count": 3,
+      "lastAttempt": 1781610195918
+    }
+  ],
+  "loginHistory": [
+    {
+      "id": "33457050-a9e1-4f68-b5a1-f048f47a216d",
+      "userId": "fc1feb9b-ff4a-4030-905b-a4c4d574be34",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:36:27.153Z"
+    },
+    {
+      "id": "122eb18a-8c5b-4ce0-a0cb-0771506990a2",
+      "userId": "5b6bda31-4ad0-4c3c-9065-66d382aa06db",
+      "email": "admin@fintrack.com",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:44:07.653Z"
+    },
+    {
+      "id": "2a4a7fef-b14b-424a-94df-86b6b56189ad",
+      "userId": "086e5bbf-c032-4b1c-80bf-70c49626e674",
+      "email": "dem@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:44:32.819Z"
+    },
+    {
+      "id": "4bde98da-a4e2-4bdf-9cf1-5d45b619b4d9",
+      "userId": "fc1feb9b-ff4a-4030-905b-a4c4d574be34",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:45:06.419Z"
+    },
+    {
+      "id": "884ee195-4ccb-4a8b-9cdc-cbfbf1d67521",
+      "userId": "fc1feb9b-ff4a-4030-905b-a4c4d574be34",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:47:46.461Z"
+    },
+    {
+      "id": "f8120847-b366-45c4-87dd-80b299430bd3",
+      "userId": "5b6bda31-4ad0-4c3c-9065-66d382aa06db",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:57:24.875Z"
+    },
+    {
+      "id": "d8a5c5de-9833-438f-ae43-ec385c0b9781",
+      "userId": "5b6bda31-4ad0-4c3c-9065-66d382aa06db",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:57:34.062Z"
+    },
+    {
+      "id": "c385616b-a660-4706-884b-ed77b9ac5db3",
+      "userId": "5b6bda31-4ad0-4c3c-9065-66d382aa06db",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:57:45.136Z"
+    },
+    {
+      "id": "b98198dd-bb63-43b5-b17f-28ed32ed9c49",
+      "userId": "5b6bda31-4ad0-4c3c-9065-66d382aa06db",
+      "email": "admin@fintrack.com",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:57:54.270Z"
+    },
+    {
+      "id": "e06116b7-ba59-4639-841d-03aa29795fa9",
+      "userId": "fc1feb9b-ff4a-4030-905b-a4c4d574be34",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T08:58:28.688Z"
+    },
+    {
+      "id": "4cc6aa3b-5adb-4642-88d9-aac0170f9917",
+      "userId": "fc1feb9b-ff4a-4030-905b-a4c4d574be34",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-10T09:28:20.457Z"
+    },
+    {
+      "id": "d2be14a4-8560-4a38-9ee5-113166953a53",
+      "userId": "fc1feb9b-ff4a-4030-905b-a4c4d574be34",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-20T08:06:22.118Z"
+    },
+    {
+      "id": "52ae53d7-4ddf-4ef6-8efa-d7d6e949c1dc",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-20T09:25:29.904Z"
+    },
+    {
+      "id": "9fceae93-8af5-4606-add1-21bf98c3411a",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-20T09:30:53.327Z"
+    },
+    {
+      "id": "95467ebf-f649-4c7c-bcea-d1d153ccb350",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-27T16:56:08.742Z"
+    },
+    {
+      "id": "e84e2faf-e399-4e11-bdad-79f1a41debbf",
+      "userId": "b56fd6ac-bafe-40dd-ad46-5fe1e72f4764",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-04-27T17:42:23.380Z"
+    },
+    {
+      "id": "65782773-cb87-4118-a4e2-a37a250debe0",
+      "userId": "b56fd6ac-bafe-40dd-ad46-5fe1e72f4764",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-04-27T17:42:42.614Z"
+    },
+    {
+      "id": "02af56cf-0beb-477d-be1e-71adc5243912",
+      "userId": "b56fd6ac-bafe-40dd-ad46-5fe1e72f4764",
+      "email": "admin@fintrack.com",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-27T17:44:14.338Z"
+    },
+    {
+      "id": "4ae3ecd9-b804-48dc-bb43-82bad016cb8f",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-27T17:59:23.821Z"
+    },
+    {
+      "id": "1875b4b3-8703-4cad-8b76-09bdf390fed9",
+      "userId": null,
+      "email": "admin@fintrack.app",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-04-27T17:59:39.397Z"
+    },
+    {
+      "id": "51510b88-d5ae-47fe-80bf-e8e04b48bab0",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-04-27T18:05:02.369Z"
+    },
+    {
+      "id": "962d5617-8543-4519-952c-31cf8aad49cd",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-05-06T07:37:09.624Z"
+    },
+    {
+      "id": "cf250810-01ea-4fa3-84fd-bb88e50579c7",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "email": "demo@fintrack.app",
+      "success": true,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:14:24.061Z"
+    },
+    {
+      "id": "0f44cb48-0edf-4209-919b-5dd8797b80b4",
+      "userId": null,
+      "email": "admin@1234",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:41:58.858Z"
+    },
+    {
+      "id": "a18762a4-0823-4f83-9875-1c7eff6d6f44",
+      "userId": null,
+      "email": "admin@1234",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:42:01.706Z"
+    },
+    {
+      "id": "26ceb78e-82e9-4b15-ad73-da3fc2a5305f",
+      "userId": null,
+      "email": "Admin@1234",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:42:13.054Z"
+    },
+    {
+      "id": "7b6591f9-e358-438a-b9ba-9cd1d9e83952",
+      "userId": "b56fd6ac-bafe-40dd-ad46-5fe1e72f4764",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:42:47.510Z"
+    },
+    {
+      "id": "80bc6ad3-cd36-4bc2-b7fa-a8cb6a577b65",
+      "userId": "b56fd6ac-bafe-40dd-ad46-5fe1e72f4764",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:42:54.258Z"
+    },
+    {
+      "id": "3fc56993-b09c-4fca-9da8-4d409ad20e20",
+      "userId": "b56fd6ac-bafe-40dd-ad46-5fe1e72f4764",
+      "email": "admin@fintrack.com",
+      "success": false,
+      "ip": "::1",
+      "timestamp": "2026-06-16T11:43:15.918Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "41edfb3c-221f-40b2-bef6-2b8ce7974b70",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "Salary Account",
+      "icon": "🏦",
+      "color": "#3B82F6",
+      "type": "savings",
+      "balance": 185000,
+      "currency": "INR",
+      "createdAt": "2025-12-21T09:25:07.091Z"
+    },
+    {
+      "id": "214ca24c-e796-4230-8efa-9b43541893a3",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "Personal Wallet",
+      "icon": "💳",
+      "color": "#10B981",
+      "type": "checking",
+      "balance": 25000,
+      "currency": "INR",
+      "createdAt": "2026-01-20T09:25:07.091Z"
+    },
+    {
+      "id": "0ee5fc84-17e4-4071-986d-c75d3bdef79f",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "name": "Investment Account",
+      "icon": "📈",
+      "color": "#F59E0B",
+      "type": "investment",
+      "balance": 450000,
+      "currency": "INR",
+      "createdAt": "2026-02-19T09:25:07.091Z"
+    }
+  ],
+  "recurringTransactions": [
+    {
+      "id": "62e42f28-168d-4d91-837a-f5730f7d0f58",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Monthly Netflix",
+      "amount": 649,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "frequency": "monthly",
+      "startDate": "2025-12-21T09:25:07.091Z",
+      "nextDueDate": "2026-04-25T09:25:07.091Z",
+      "active": true,
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "c39c68ec-5dd2-4522-aec4-e52bd0d6c7d6",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Monthly Spotify",
+      "amount": 119,
+      "type": "expense",
+      "categoryId": "cat_subscriptions",
+      "frequency": "monthly",
+      "startDate": "2025-12-21T09:25:07.091Z",
+      "nextDueDate": "2026-04-25T09:25:07.091Z",
+      "active": true,
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "63b18c5f-b18e-4baf-869c-0b1f6bd6346c",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Monthly Salary",
+      "amount": 85000,
+      "type": "income",
+      "categoryId": "cat_income",
+      "frequency": "monthly",
+      "startDate": "2025-12-21T09:25:07.091Z",
+      "nextDueDate": "2026-04-25T09:25:07.091Z",
+      "active": true,
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "0e172213-96c8-4a9a-b9fe-a702f346e611",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Biweekly Gym",
+      "amount": 500,
+      "type": "expense",
+      "categoryId": "cat_health",
+      "frequency": "weekly",
+      "startDate": "2026-01-30T09:25:07.091Z",
+      "nextDueDate": "2026-04-23T09:25:07.091Z",
+      "active": true,
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    },
+    {
+      "id": "d8ea9879-3a66-4a92-932f-1a39834c343e",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "description": "Monthly SIP - Mutual Fund",
+      "amount": 5000,
+      "type": "expense",
+      "categoryId": "cat_investment",
+      "frequency": "monthly",
+      "startDate": "2025-12-21T09:25:07.091Z",
+      "nextDueDate": "2026-04-25T09:25:07.091Z",
+      "active": true,
+      "createdAt": "2026-04-20T09:25:07.092Z"
+    }
+  ],
+  "backups": [
+    {
+      "id": "82edbcfe-d7f3-4612-8b4e-78b6edcd1298",
+      "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+      "backupDate": "2026-04-20T09:25:41.948Z",
+      "data": {
+        "user": {
+          "id": "bfaadca9-a30d-4d40-a744-434376761d20",
+          "name": "Anvith Chakilam",
+          "email": "demo@fintrack.app",
+          "password": "$2a$12$eON53RVJoSKhYyN0v4CV5ODATpzbpSs47AOr0TFA57rUwQFc9B7H6",
+          "avatar": null,
+          "currency": "INR",
+          "createdAt": "2026-04-20T09:25:07.091Z"
+        },
+        "transactions": [
+          {
+            "id": "ed109af6-c015-4979-a3e6-28a3ce2b2aa1",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Salary - April 2026",
+            "amount": 85000,
+            "type": "income",
+            "categoryId": "cat_income",
+            "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+            "date": "2026-04-15T09:25:07.091Z",
+            "notes": "Monthly salary credit",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-15T09:25:07.091Z"
+          },
+          {
+            "id": "e5c1e991-db2f-492a-8c27-beba1440df44",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Salary - March 2026",
+            "amount": 85000,
+            "type": "income",
+            "categoryId": "cat_income",
+            "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+            "date": "2026-03-16T09:25:07.091Z",
+            "notes": "Monthly salary credit",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-16T09:25:07.091Z"
+          },
+          {
+            "id": "410b2c0b-f2da-47df-acbe-bf7ee17f86e4",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Salary - February 2026",
+            "amount": 85000,
+            "type": "income",
+            "categoryId": "cat_income",
+            "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+            "date": "2026-02-16T09:25:07.091Z",
+            "notes": "Monthly salary credit",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-16T09:25:07.091Z"
+          },
+          {
+            "id": "d56656cb-a5b3-45b5-8fa1-c71a9c1384c2",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Freelance payment - Web project",
+            "amount": 15000,
+            "type": "income",
+            "categoryId": "cat_income",
+            "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+            "date": "2026-03-31T09:25:07.091Z",
+            "notes": "Client project delivery",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-31T09:25:07.091Z"
+          },
+          {
+            "id": "194ea756-acdf-4db7-b346-412b0674bc5b",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Freelance - UI design",
+            "amount": 8000,
+            "type": "income",
+            "categoryId": "cat_income",
+            "accountId": "0f31d320-aa51-40dc-8e3b-e41d5a957199",
+            "date": "2026-03-01T09:25:07.091Z",
+            "notes": "Logo design project",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-01T09:25:07.091Z"
+          },
+          {
+            "id": "7ba285bc-e3af-4be0-bc6e-022878d490a0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Swiggy - Biryani House",
+            "amount": 450,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-19T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-19T09:25:07.091Z"
+          },
+          {
+            "id": "5919b65e-670c-4d32-ac29-cbfb64f9b52f",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zomato - Pizza delivery",
+            "amount": 599,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-17T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-17T09:25:07.091Z"
+          },
+          {
+            "id": "84991111-3695-4cda-9446-e8543e0013b3",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Swiggy - South Indian",
+            "amount": 320,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-14T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-14T09:25:07.091Z"
+          },
+          {
+            "id": "13bed5b5-f8d0-4084-8aee-80be76f7f431",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "KFC - Bucket meal",
+            "amount": 799,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-10T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-10T09:25:07.091Z"
+          },
+          {
+            "id": "b569db58-0acc-433a-afdf-67468743bd0e",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Dominos - Medium pizza",
+            "amount": 549,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-06T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-06T09:25:07.091Z"
+          },
+          {
+            "id": "aa4f4cee-850a-4a64-907d-72a8c004ce2d",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zomato - Chinese food",
+            "amount": 680,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-02T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-02T09:25:07.091Z"
+          },
+          {
+            "id": "b83c6855-1876-463a-ac2e-ce899e9ec67c",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Swiggy - Healthy bowl",
+            "amount": 390,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-29T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-29T09:25:07.091Z"
+          },
+          {
+            "id": "8220d97a-575c-4706-9194-4a0875d1cb4e",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "McDonalds - Combo meal",
+            "amount": 299,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-23T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-23T09:25:07.091Z"
+          },
+          {
+            "id": "9d893c9a-ead0-45dd-bd2a-2384ea1751b7",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Swiggy - Late night snack",
+            "amount": 250,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-16T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-16T09:25:07.091Z"
+          },
+          {
+            "id": "b289f428-24e0-4435-8b05-67ffdd8888e0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zomato - Restaurant order",
+            "amount": 1200,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-09T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-09T09:25:07.091Z"
+          },
+          {
+            "id": "851bf2fa-86f1-473f-84c4-9aa48076b4a3",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Swiggy - North Indian thali",
+            "amount": 380,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-02-24T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-24T09:25:07.091Z"
+          },
+          {
+            "id": "c351f576-c432-4c72-ad57-dd33b11a5ad2",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "KFC - Zinger box",
+            "amount": 499,
+            "type": "expense",
+            "categoryId": "cat_food",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-02-19T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-19T09:25:07.091Z"
+          },
+          {
+            "id": "e311156f-a1cd-45ba-bc5e-cd6ef2405bcd",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Uber - Office commute",
+            "amount": 180,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-18T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-18T09:25:07.091Z"
+          },
+          {
+            "id": "69568bcc-5547-4a1c-9e6a-eb05f718be1c",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Ola - Airport pickup",
+            "amount": 850,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-12T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-12T09:25:07.091Z"
+          },
+          {
+            "id": "8e792811-428b-4206-96ea-fc62f1996f23",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Rapido - Bike ride",
+            "amount": 75,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-08T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-08T09:25:07.091Z"
+          },
+          {
+            "id": "bdba69a8-d18e-407d-9bc3-b2def5f415b4",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Uber - Evening ride",
+            "amount": 220,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-04T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-04T09:25:07.091Z"
+          },
+          {
+            "id": "471148bf-64be-4744-809b-1b44241bda25",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Metro recharge",
+            "amount": 500,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-26T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-26T09:25:07.091Z"
+          },
+          {
+            "id": "b2cca747-46de-4f7e-8616-e25cfff46817",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Ola - Weekend trip",
+            "amount": 450,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-13T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-13T09:25:07.091Z"
+          },
+          {
+            "id": "684f0d99-46ae-4401-b35d-f7887a5e229b",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Uber - Daily commute",
+            "amount": 150,
+            "type": "expense",
+            "categoryId": "cat_travel",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-03T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-03T09:25:07.091Z"
+          },
+          {
+            "id": "d510ed68-b949-41ad-a2d9-a3099856286d",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Amazon - Wireless earbuds",
+            "amount": 2499,
+            "type": "expense",
+            "categoryId": "cat_shopping",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-16T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-16T09:25:07.091Z"
+          },
+          {
+            "id": "71e795d4-1d58-4e52-9b47-940142ded707",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Flipkart - Phone case",
+            "amount": 399,
+            "type": "expense",
+            "categoryId": "cat_shopping",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-05T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-05T09:25:07.091Z"
+          },
+          {
+            "id": "2f63e7e1-3a02-41ae-82ec-df44731c3e84",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Myntra - T-shirts pack",
+            "amount": 1299,
+            "type": "expense",
+            "categoryId": "cat_shopping",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-21T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-21T09:25:07.091Z"
+          },
+          {
+            "id": "1389f67c-85ce-4815-a266-cb25828506f9",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Amazon - Laptop stand",
+            "amount": 1899,
+            "type": "expense",
+            "categoryId": "cat_shopping",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-06T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-06T09:25:07.091Z"
+          },
+          {
+            "id": "055d95a7-138c-46f9-b11c-6ce207360545",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Flipkart - Books order",
+            "amount": 650,
+            "type": "expense",
+            "categoryId": "cat_shopping",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-02-24T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-24T09:25:07.091Z"
+          },
+          {
+            "id": "8c865535-e155-49d5-9743-88c18eec8ecf",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Netflix - Monthly",
+            "amount": 649,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-15T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-15T09:25:07.091Z"
+          },
+          {
+            "id": "bf83eb7a-0f55-48bd-ae26-34fc96338410",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Spotify - Premium",
+            "amount": 119,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-15T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-15T09:25:07.091Z"
+          },
+          {
+            "id": "44163e07-e225-41ee-beaf-91c92d254955",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Hotstar - Annual (pro-rata)",
+            "amount": 250,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-15T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-15T09:25:07.091Z"
+          },
+          {
+            "id": "6178abf8-a9c8-4fe1-b279-c0b02d1baea7",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Netflix - Monthly",
+            "amount": 649,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-16T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-16T09:25:07.091Z"
+          },
+          {
+            "id": "d5c32184-b3ec-48df-8c62-8bb9768df6e3",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Spotify - Premium",
+            "amount": 119,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-16T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-16T09:25:07.091Z"
+          },
+          {
+            "id": "e097c6dd-88cf-4f92-be6c-1a3abf1207d9",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Netflix - Monthly",
+            "amount": 649,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-02-14T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-14T09:25:07.091Z"
+          },
+          {
+            "id": "f72ab08c-1f12-45a3-a83d-4db2e99c5b0a",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Spotify - Premium",
+            "amount": 119,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-02-14T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-14T09:25:07.091Z"
+          },
+          {
+            "id": "c32a9dd9-8427-4cca-b997-55df160778e7",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Electricity bill - April",
+            "amount": 1800,
+            "type": "expense",
+            "categoryId": "cat_utilities",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-13T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-13T09:25:07.091Z"
+          },
+          {
+            "id": "39f0bda1-a0e4-4b8c-b8d3-6ed0f133095c",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Broadband - Airtel",
+            "amount": 999,
+            "type": "expense",
+            "categoryId": "cat_utilities",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-13T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-13T09:25:07.091Z"
+          },
+          {
+            "id": "5c9c7232-c800-44e5-92bb-99c0daf4c0b5",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Water bill",
+            "amount": 350,
+            "type": "expense",
+            "categoryId": "cat_utilities",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-13T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-13T09:25:07.091Z"
+          },
+          {
+            "id": "e4d91f0c-0018-4b00-9eaa-3f550b0230c5",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Electricity bill - March",
+            "amount": 2100,
+            "type": "expense",
+            "categoryId": "cat_utilities",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-14T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-14T09:25:07.091Z"
+          },
+          {
+            "id": "d00c6eee-35fa-4408-8011-5f9fb470b0e4",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Broadband - Airtel",
+            "amount": 999,
+            "type": "expense",
+            "categoryId": "cat_utilities",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-14T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-14T09:25:07.091Z"
+          },
+          {
+            "id": "21018c3a-3c9d-44e4-a297-7716facc4034",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zerodha - SIP NIFTY50",
+            "amount": 5000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-17T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-17T09:25:07.091Z"
+          },
+          {
+            "id": "6bb9ed1c-7acf-45d0-85ab-16d7598b5a6e",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Groww - Mutual Fund SIP",
+            "amount": 3000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-17T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-17T09:25:07.091Z"
+          },
+          {
+            "id": "d249f589-02d3-4b48-b63d-d1e4bb61089c",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zerodha - Stock purchase",
+            "amount": 8000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-31T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-31T09:25:07.091Z"
+          },
+          {
+            "id": "9302c31a-45f7-4c73-9543-61ad3e0bc0c0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zerodha - SIP NIFTY50",
+            "amount": 5000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-18T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-18T09:25:07.091Z"
+          },
+          {
+            "id": "e020e0dd-04e7-43b2-a1e6-d4e50456f76e",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Groww - Mutual Fund SIP",
+            "amount": 3000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-18T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-18T09:25:07.091Z"
+          },
+          {
+            "id": "88d77618-59b1-41b2-9c75-676841d24ed3",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Zerodha - SIP NIFTY50",
+            "amount": 5000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-02-16T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-02-16T09:25:07.091Z"
+          },
+          {
+            "id": "76650d9f-8e9e-4b50-9c54-c087883a82e0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Pharmacy - Medicines",
+            "amount": 450,
+            "type": "expense",
+            "categoryId": "cat_health",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-11T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-11T09:25:07.091Z"
+          },
+          {
+            "id": "a48eac3b-3b56-4289-879b-d2ce0f6e0502",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Hospital - Health checkup",
+            "amount": 2500,
+            "type": "expense",
+            "categoryId": "cat_health",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-11T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-11T09:25:07.091Z"
+          },
+          {
+            "id": "3249677c-c367-4a38-9923-a6e454bc3dee",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Udemy - React course",
+            "amount": 499,
+            "type": "expense",
+            "categoryId": "cat_education",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-04-09T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-04-09T09:25:07.091Z"
+          },
+          {
+            "id": "de26b9f7-3763-4b82-a119-fcad6880fdbc",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Coursera - ML specialization",
+            "amount": 3200,
+            "type": "expense",
+            "categoryId": "cat_education",
+            "accountId": "1b15aab5-8626-43cb-bf7a-3d088b70630f",
+            "date": "2026-03-01T09:25:07.091Z",
+            "notes": "",
+            "tags": [],
+            "autoCategorized": true,
+            "createdAt": "2026-03-01T09:25:07.091Z"
+          }
+        ],
+        "categories": [
+          {
+            "id": "cat_food",
+            "name": "Food & Dining",
+            "icon": "🍔",
+            "color": "#F59E0B",
+            "isSystem": true
+          },
+          {
+            "id": "cat_travel",
+            "name": "Travel",
+            "icon": "🚕",
+            "color": "#8B5CF6",
+            "isSystem": true
+          },
+          {
+            "id": "cat_shopping",
+            "name": "Shopping",
+            "icon": "🛍️",
+            "color": "#EC4899",
+            "isSystem": true
+          },
+          {
+            "id": "cat_investment",
+            "name": "Investment",
+            "icon": "📈",
+            "color": "#10B981",
+            "isSystem": true
+          },
+          {
+            "id": "cat_subscriptions",
+            "name": "Subscriptions",
+            "icon": "🎬",
+            "color": "#3B82F6",
+            "isSystem": true
+          },
+          {
+            "id": "cat_utilities",
+            "name": "Utilities",
+            "icon": "🏠",
+            "color": "#6B7280",
+            "isSystem": true
+          },
+          {
+            "id": "cat_income",
+            "name": "Income",
+            "icon": "💰",
+            "color": "#10B981",
+            "isSystem": true
+          },
+          {
+            "id": "cat_health",
+            "name": "Health",
+            "icon": "🏥",
+            "color": "#EF4444",
+            "isSystem": true
+          },
+          {
+            "id": "cat_education",
+            "name": "Education",
+            "icon": "📚",
+            "color": "#F97316",
+            "isSystem": true
+          },
+          {
+            "id": "cat_other",
+            "name": "Other",
+            "icon": "📦",
+            "color": "#9CA3AF",
+            "isSystem": true
+          }
+        ],
+        "categoryRules": [
+          {
+            "id": "rule_1",
+            "keyword": "swiggy",
+            "categoryId": "cat_food",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_2",
+            "keyword": "zomato",
+            "categoryId": "cat_food",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_3",
+            "keyword": "dominos",
+            "categoryId": "cat_food",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_4",
+            "keyword": "mcdonalds",
+            "categoryId": "cat_food",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_5",
+            "keyword": "kfc",
+            "categoryId": "cat_food",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_6",
+            "keyword": "burger king",
+            "categoryId": "cat_food",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_7",
+            "keyword": "uber",
+            "categoryId": "cat_travel",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_8",
+            "keyword": "ola",
+            "categoryId": "cat_travel",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_9",
+            "keyword": "rapido",
+            "categoryId": "cat_travel",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_10",
+            "keyword": "metro",
+            "categoryId": "cat_travel",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_11",
+            "keyword": "amazon",
+            "categoryId": "cat_shopping",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_12",
+            "keyword": "flipkart",
+            "categoryId": "cat_shopping",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_13",
+            "keyword": "myntra",
+            "categoryId": "cat_shopping",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_14",
+            "keyword": "meesho",
+            "categoryId": "cat_shopping",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_15",
+            "keyword": "zerodha",
+            "categoryId": "cat_investment",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_16",
+            "keyword": "upstox",
+            "categoryId": "cat_investment",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_17",
+            "keyword": "groww",
+            "categoryId": "cat_investment",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_18",
+            "keyword": "nifty",
+            "categoryId": "cat_investment",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_19",
+            "keyword": "netflix",
+            "categoryId": "cat_subscriptions",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_20",
+            "keyword": "hotstar",
+            "categoryId": "cat_subscriptions",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_21",
+            "keyword": "spotify",
+            "categoryId": "cat_subscriptions",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_22",
+            "keyword": "prime",
+            "categoryId": "cat_subscriptions",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_23",
+            "keyword": "electricity",
+            "categoryId": "cat_utilities",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_24",
+            "keyword": "water",
+            "categoryId": "cat_utilities",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_25",
+            "keyword": "broadband",
+            "categoryId": "cat_utilities",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_26",
+            "keyword": "salary",
+            "categoryId": "cat_income",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_27",
+            "keyword": "income",
+            "categoryId": "cat_income",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_28",
+            "keyword": "credit",
+            "categoryId": "cat_income",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_29",
+            "keyword": "hospital",
+            "categoryId": "cat_health",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_30",
+            "keyword": "pharmacy",
+            "categoryId": "cat_health",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_31",
+            "keyword": "udemy",
+            "categoryId": "cat_education",
+            "priority": 1,
+            "userId": null
+          },
+          {
+            "id": "rule_32",
+            "keyword": "coursera",
+            "categoryId": "cat_education",
+            "priority": 1,
+            "userId": null
+          }
+        ],
+        "budgetGoals": [
+          {
+            "id": "db179b36-c280-4635-8801-ffacd484bbcc",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "categoryId": "cat_food",
+            "amount": 5000,
+            "period": "monthly",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "9a9d6820-c774-49ee-81ce-02747e6ee3ea",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "categoryId": "cat_shopping",
+            "amount": 3000,
+            "period": "monthly",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "96448f4e-e30a-4bff-bdda-c9559fe70c2b",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "categoryId": "cat_subscriptions",
+            "amount": 1500,
+            "period": "monthly",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "d60fe1e5-ef34-4c16-a3ac-c692ab8b6be8",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "categoryId": "cat_travel",
+            "amount": 2000,
+            "period": "monthly",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          }
+        ],
+        "savingsGoals": [
+          {
+            "id": "19862f16-9047-474a-93aa-553693367bb0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "name": "Emergency Fund",
+            "targetAmount": 200000,
+            "currentAmount": 85000,
+            "targetDate": "2027-04-20",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "087b6f31-b358-43b1-81f7-01317b2810a6",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "name": "Goa Trip",
+            "targetAmount": 30000,
+            "currentAmount": 12000,
+            "targetDate": "2026-10-20",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "5ee06f85-7f44-416a-b18a-26b1839b50f0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "name": "New Laptop",
+            "targetAmount": 80000,
+            "currentAmount": 45000,
+            "targetDate": null,
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          }
+        ],
+        "accounts": [
+          {
+            "id": "41edfb3c-221f-40b2-bef6-2b8ce7974b70",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "name": "Salary Account",
+            "icon": "🏦",
+            "color": "#3B82F6",
+            "type": "savings",
+            "balance": 185000,
+            "currency": "INR",
+            "createdAt": "2025-12-21T09:25:07.091Z"
+          },
+          {
+            "id": "214ca24c-e796-4230-8efa-9b43541893a3",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "name": "Personal Wallet",
+            "icon": "💳",
+            "color": "#10B981",
+            "type": "checking",
+            "balance": 25000,
+            "currency": "INR",
+            "createdAt": "2026-01-20T09:25:07.091Z"
+          },
+          {
+            "id": "0ee5fc84-17e4-4071-986d-c75d3bdef79f",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "name": "Investment Account",
+            "icon": "📈",
+            "color": "#F59E0B",
+            "type": "investment",
+            "balance": 450000,
+            "currency": "INR",
+            "createdAt": "2026-02-19T09:25:07.091Z"
+          }
+        ],
+        "recurringTransactions": [
+          {
+            "id": "62e42f28-168d-4d91-837a-f5730f7d0f58",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Monthly Netflix",
+            "amount": 649,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "frequency": "monthly",
+            "startDate": "2025-12-21T09:25:07.091Z",
+            "nextDueDate": "2026-04-25T09:25:07.091Z",
+            "active": true,
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "c39c68ec-5dd2-4522-aec4-e52bd0d6c7d6",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Monthly Spotify",
+            "amount": 119,
+            "type": "expense",
+            "categoryId": "cat_subscriptions",
+            "frequency": "monthly",
+            "startDate": "2025-12-21T09:25:07.091Z",
+            "nextDueDate": "2026-04-25T09:25:07.091Z",
+            "active": true,
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "63b18c5f-b18e-4baf-869c-0b1f6bd6346c",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Monthly Salary",
+            "amount": 85000,
+            "type": "income",
+            "categoryId": "cat_income",
+            "frequency": "monthly",
+            "startDate": "2025-12-21T09:25:07.091Z",
+            "nextDueDate": "2026-04-25T09:25:07.091Z",
+            "active": true,
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "0e172213-96c8-4a9a-b9fe-a702f346e611",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Biweekly Gym",
+            "amount": 500,
+            "type": "expense",
+            "categoryId": "cat_health",
+            "frequency": "weekly",
+            "startDate": "2026-01-30T09:25:07.091Z",
+            "nextDueDate": "2026-04-23T09:25:07.091Z",
+            "active": true,
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "d8ea9879-3a66-4a92-932f-1a39834c343e",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "description": "Monthly SIP - Mutual Fund",
+            "amount": 5000,
+            "type": "expense",
+            "categoryId": "cat_investment",
+            "frequency": "monthly",
+            "startDate": "2025-12-21T09:25:07.091Z",
+            "nextDueDate": "2026-04-25T09:25:07.091Z",
+            "active": true,
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          }
+        ],
+        "portfolioHoldings": [
+          {
+            "id": "01b3e0e7-899a-45f5-a527-fcc3d7886e75",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "RELIANCE",
+            "quantity": 10,
+            "avgPrice": 2650,
+            "type": "stock",
+            "createdAt": "2026-02-19T09:25:07.091Z"
+          },
+          {
+            "id": "316679f4-3d19-462d-a49a-a603f2870578",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "TCS",
+            "quantity": 5,
+            "avgPrice": 3750,
+            "type": "stock",
+            "createdAt": "2026-03-06T09:25:07.091Z"
+          },
+          {
+            "id": "31fdbc3b-ec4b-490f-a533-c7bd73eea53d",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "INFY",
+            "quantity": 15,
+            "avgPrice": 1380,
+            "type": "stock",
+            "createdAt": "2026-03-21T09:25:07.091Z"
+          },
+          {
+            "id": "07c6ae0c-fe09-4099-bccf-a47481941660",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "HDFCBANK",
+            "quantity": 8,
+            "avgPrice": 1580,
+            "type": "stock",
+            "createdAt": "2026-03-01T09:25:07.091Z"
+          },
+          {
+            "id": "4ac20a80-3802-4bba-8edb-1d984c288eea",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "NIFTY50",
+            "quantity": 20,
+            "avgPrice": 21500,
+            "type": "etf",
+            "createdAt": "2026-02-09T09:25:07.091Z"
+          },
+          {
+            "id": "c9e42721-6cc6-4e55-918c-e6e66c3f032a",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "GOLDBEES",
+            "quantity": 100,
+            "avgPrice": 55.5,
+            "type": "etf",
+            "createdAt": "2026-01-30T09:25:07.091Z"
+          }
+        ],
+        "portfolioTransactions": [
+          {
+            "id": "3d12affd-5fbc-47c7-abcd-c68a500374c8",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "RELIANCE",
+            "type": "buy",
+            "quantity": 10,
+            "price": 2650,
+            "total": 26500,
+            "date": "2026-02-19T09:25:07.091Z",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "4bbb27fc-fdb9-4d31-a691-d8c4bec2b7e0",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "TCS",
+            "type": "buy",
+            "quantity": 5,
+            "price": 3750,
+            "total": 18750,
+            "date": "2026-03-06T09:25:07.091Z",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "35351ecf-37cd-47f5-a94a-aa76b6ee8df4",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "INFY",
+            "type": "buy",
+            "quantity": 15,
+            "price": 1380,
+            "total": 20700,
+            "date": "2026-03-21T09:25:07.091Z",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "440d2685-db2c-4aa5-89e2-a0f7cf55d0ea",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "HDFCBANK",
+            "type": "buy",
+            "quantity": 8,
+            "price": 1580,
+            "total": 12640,
+            "date": "2026-03-01T09:25:07.091Z",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "5af1b15b-3f66-4976-a404-8a23205cbdc7",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "NIFTY50",
+            "type": "buy",
+            "quantity": 20,
+            "price": 21500,
+            "total": 430000,
+            "date": "2026-02-09T09:25:07.091Z",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          },
+          {
+            "id": "8e0d65b5-de68-49f3-9848-91588506ff26",
+            "userId": "bfaadca9-a30d-4d40-a744-434376761d20",
+            "symbol": "GOLDBEES",
+            "type": "buy",
+            "quantity": 100,
+            "price": 55.5,
+            "total": 5550,
+            "date": "2026-01-30T09:25:07.091Z",
+            "createdAt": "2026-04-20T09:25:07.092Z"
+          }
+        ]
+      }
+    }
+  ]
+}

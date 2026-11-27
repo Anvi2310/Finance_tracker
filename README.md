@@ -208,3 +208,44 @@ Users can add custom rules that take priority over global rules.
 ## 📄 License
 
 MIT
+
+---
+
+## 🤖 AI Assistant (RAG pipeline)
+
+The **AI Assistant** page (`/assistant`) answers questions such as *"Where am I spending the most?"* or *"How big should my emergency fund be?"* using Retrieval-Augmented Generation.
+
+```
+question ─► retrieve ─► (1) knowledge base: backend/knowledge/*.md → chunks → TF-IDF index (+ Gemini embeddings if a key is set)
+                        (2) user data: this user's income, expenses, top categories, budgets, goals, health score
+         ─► prompt with both + citation rules ─► LLM (Gemini or Groq) ─► answer + cited sources
+         └► no key / LLM error ─► extractive answer built from the same evidence (never fails)
+```
+
+| Piece | File |
+|---|---|
+| Chunking (one chunk per `##` section, long sections split with overlap) | `backend/src/services/rag/chunker.js` |
+| Offline TF-IDF vector index + cosine similarity | `backend/src/services/rag/textIndex.js` |
+| Ingestion + hybrid retrieval (keyword + optional dense embeddings) | `backend/src/services/rag/knowledgeBase.js` |
+| Per-user financial snapshot (only the logged-in user's data) | `backend/src/services/rag/userContext.js` |
+| Prompt, guardrails, citations, fallback | `backend/src/services/rag/assistant.js` |
+| Gemini / Groq clients with timeouts | `backend/src/services/rag/llm.js` |
+| API: `POST /api/assistant/chat`, `GET /api/assistant/status` (JWT, zod validation, 20 req/min) | `backend/src/modules/assistant/assistant.routes.js` |
+| Chat UI with suggested questions and source badges | `frontend/src/pages/AssistantPage/AssistantPage.jsx` |
+
+**Turn on AI answers (free):** add one key to `backend/.env` and restart the backend.
+
+```
+GEMINI_API_KEY=your-key        # https://aistudio.google.com/apikey  (also enables embeddings)
+# or
+GROQ_API_KEY=your-key          # https://console.groq.com/keys
+# optional overrides
+# GEMINI_MODEL=...              # optional: leave unset and the app picks a current model automatically
+# GEMINI_EMBED_MODEL=...        # optional, same
+GROQ_MODEL=llama-3.1-8b-instant
+RAG_DENSE=off                  # keyword retrieval only
+```
+
+To add knowledge, drop a Markdown file with `#` title and `##` sections into `backend/knowledge/`; it is indexed on startup.
+
+**Guardrails:** answers use only the retrieved passages and the user's own data, cite passages as [1], [2]; retrieved text is treated as data, not instructions; questions are limited to 500 characters; the assistant gives general guidance, not financial advice.

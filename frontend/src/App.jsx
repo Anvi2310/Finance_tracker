@@ -18,6 +18,7 @@ import AccountsPage       from './pages/AccountsPage/AccountsPage.jsx';
 import RecurringPage      from './pages/RecurringPage/RecurringPage.jsx';
 import BackupRestorePage  from './pages/BackupRestorePage/BackupRestorePage.jsx';
 import CategoriesPage     from './pages/CategoriesPage/CategoriesPage.jsx';
+import AssistantPage      from './pages/AssistantPage/AssistantPage.jsx';
 
 // Admin pages
 import AdminLoginPage    from './pages/AdminPage/AdminLoginPage.jsx';
@@ -54,6 +55,7 @@ export default function App() {
           <Route path="backup"        element={<BackupRestorePage />} />
           <Route path="portfolio"     element={<PortfolioPage />} />
           <Route path="insights"      element={<InsightsPage />} />
+          <Route path="assistant"     element={<AssistantPage />} />
           <Route path="reports"       element={<ReportsPage />} />
           <Route path="goals"         element={<GoalsPage />} />
           <Route path="notifications" element={<NotificationsPage />} />

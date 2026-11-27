@@ -22,6 +22,8 @@ import adminRoutes          from './modules/admin/admin.routes.js';
 import accountsRoutes       from './modules/accounts/accounts.routes.js';
 import recurringRoutes      from './modules/recurring/recurring.routes.js';
 import backupRoutes         from './modules/backup/backup.routes.js';
+import assistantRoutes      from './modules/assistant/assistant.routes.js';
+import { buildKnowledgeBase } from './services/rag/knowledgeBase.js';
 
 const app = express();
 const PORT = process.env.PORT || 4000;
@@ -52,6 +54,7 @@ app.use('/api/insights',      insightsRoutes);
 app.use('/api/notifications', notificationsRoutes);
 app.use('/api/reports',       reportsRoutes);
 app.use('/api/admin',         adminRoutes);
+app.use('/api/assistant',     assistantRoutes);
 
 app.get('/api/health', (_, res) => res.json({ status: 'ok', timestamp: new Date().toISOString() }));
 
@@ -101,6 +104,7 @@ async function seedAdmin() {
 async function bootstrap() {
   await initDb();
   await seedAdmin();
+  await buildKnowledgeBase();
   app.listen(PORT, () => {
     console.log(`\n🚀 FinTrack API running at http://localhost:${PORT}`);
     console.log(`   Broker Mode:    ${process.env.BROKER_MODE || 'mock'}`);

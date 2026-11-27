@@ -8,6 +8,7 @@ const NAV = [
   { to: '/recurring',    icon: '🔄', label: 'Recurring' },
   { to: '/portfolio',    icon: '📊', label: 'Portfolio' },
   { to: '/insights',     icon: '💡', label: 'Insights' },
+  { to: '/assistant',    icon: '🤖', label: 'AI Assistant' },
   { to: '/reports',      icon: '📄', label: 'Reports' },
   { to: '/goals',        icon: '🎯', label: 'Goals' },
   { to: '/notifications',icon: '🔔', label: 'Alerts' },

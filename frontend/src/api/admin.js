@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const adminClient = axios.create({
-  baseURL: 'https://finance-tracker-backend-os9p.onrender.com/api/admin',
+  baseURL: (import.meta.env.VITE_API_URL || 'https://finance-tracker-backend-os9p.onrender.com/api') + '/admin',
   headers: { 'Content-Type': 'application/json' }
 });
 

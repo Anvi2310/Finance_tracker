@@ -3,7 +3,7 @@
  * Every call has a timeout; callers fall back to offline behaviour on failure.
  */
 const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
-const TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 15000);
+const TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 25000);
 
 async function postJson(url, body, headers) {
   const controller = new AbortController();
@@ -58,8 +58,9 @@ async function chatModelCandidates() {
     .map(m => m.name.replace(/^models\//, ''))
     // stable text models only: skip lite/image/audio/live/preview/experimental variants
     .filter(n => /^gemini-[\d.]+-flash(-lite)?$/.test(n));
-  const rank = n => versionOf(n) * 10 - (n.endsWith('-lite') ? 5 : 0);
-  return models.sort((a, b) => rank(b) - rank(a)).slice(0, 4);
+  // Fast, cheap 'lite' models first (best for short, grounded answers on a free server), newest first.
+  const rank = n => versionOf(n) * 10 + (n.endsWith('-lite') ? 100 : 0);
+  return models.sort((a, b) => rank(b) - rank(a)).slice(0, 3);
 }
 
 async function embedModelCandidates() {
@@ -97,10 +98,12 @@ export async function generate(system, messages) {
         }, { 'x-goog-api-key': process.env.GEMINI_API_KEY });
         const text = data?.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('').trim();
         if (!text) throw new Error('Empty LLM response');
+        if (workingChatModel !== model) console.log(`[rag] using Gemini model ${model}`);
         workingChatModel = model;
         return { text, provider, model };
       } catch (err) {
         lastErr = err;
+        console.warn(`[rag] Gemini model ${model} failed: ${err.message}`);
         if (workingChatModel === model) workingChatModel = null; // re-discover next time
       }
     }

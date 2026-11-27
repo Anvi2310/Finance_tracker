@@ -24,7 +24,13 @@ function buildPrompt(question, userContext, hits) {
 
 function extractiveAnswer(userContext, hits) {
   const parts = [];
-  if (userContext.text) parts.push(`Here is what I can see in your data:\n${userContext.text.split('\n').map(l => `• ${l}`).join('\n')}`);
+  if (userContext.text) {
+    // The DATA NOTE line is an instruction for the LLM; show users a plain sentence instead.
+    const lines = userContext.text.split('\n').map(l => l.startsWith('DATA NOTE:')
+      ? l.replace(/^DATA NOTE: /, 'Note: ').replace(/ When the user asks.*$/, '')
+      : l);
+    parts.push(`Here is what I can see in your data:\n${lines.map(l => `• ${l}`).join('\n')}`);
+  }
   if (hits.length) {
     const guidance = hits.slice(0, 2).map((h, i) => {
       const first = h.chunk.text.match(/[^.!?]+[.!?]/g)?.slice(0, 2).map(x => x.trim()).join(' ') || h.chunk.text;
@@ -34,7 +40,7 @@ function extractiveAnswer(userContext, hits) {
   } else {
     parts.push("I couldn't find guidance on that in my knowledge base.");
   }
-  parts.push('(AI summary is off — add GEMINI_API_KEY or GROQ_API_KEY to the backend .env to enable it.)');
+  parts.push('(Showing source excerpts only. The AI summary is unavailable right now.)');
   return parts.join('\n\n');
 }
 

@@ -26,6 +26,7 @@ import assistantRoutes      from './modules/assistant/assistant.routes.js';
 import { buildKnowledgeBase } from './services/rag/knowledgeBase.js';
 
 const app = express();
+app.set('trust proxy', 1); // behind Render's proxy: use the real client IP for rate limiting
 const PORT = process.env.PORT || 4000;
 
 // ─── Security ────────────────────────────────────────────────────────────────
